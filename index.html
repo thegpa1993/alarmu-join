@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>알람유(Alarm-U) 테스터 그룹 참여</title>
+  <script>
+    (function () {
+      var target = "https://groups.google.com/g/alarmu-tester";
+      var ua = navigator.userAgent || "";
+      if (/KAKAOTALK/i.test(ua)) {
+        location.href = "kakaotalk://web/openExternal?url=" + encodeURIComponent(target);
+      } else {
+        location.replace(target);
+      }
+    })();
+  </script>
+</head>
+<body style="font-family:sans-serif;text-align:center;padding:40px 20px;">
+  <h3>알람유(Alarm-U) 테스터 그룹으로 이동 중...</h3>
+  <p>자동으로 열리지 않으면 아래 버튼을 눌러주세요.</p>
+  <a href="https://groups.google.com/g/alarmu-tester"
+     style="display:inline-block;padding:12px 24px;background:#1a73e8;color:#fff;border-radius:8px;text-decoration:none;">
+    테스터 그룹 열기
+  </a>
+</body>
+</html>
