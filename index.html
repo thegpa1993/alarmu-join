@@ -3,25 +3,203 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>알람유(Alarm-U) 테스터 그룹 참여</title>
+  <title>알람유(Alarm-U) 비공개 테스트 참여</title>
+  <meta name="description" content="매일 같은 시간, 유튜브로 완성하는 나만의 루틴 - 알람유(Alarm-U) 비공개 테스트 참여 안내" />
+  <meta property="og:title" content="알람유(Alarm-U) 비공개 테스트 참여" />
+  <meta property="og:description" content="1) 테스터 권한 받기 → 2) 앱 설치하기" />
   <script>
     (function () {
-      var target = "https://groups.google.com/g/alarmu-tester";
       var ua = navigator.userAgent || "";
       if (/KAKAOTALK/i.test(ua)) {
-        location.href = "kakaotalk://web/openExternal?url=" + encodeURIComponent(target);
-      } else {
-        location.replace(target);
+        location.href = "kakaotalk://web/openExternal?url=" + encodeURIComponent(location.href);
       }
     })();
   </script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      background: linear-gradient(160deg, #0f172a 0%, #1e3a8a 55%, #2563eb 100%);
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 28px 22px 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: #1d4ed8;
+      background: #dbeafe;
+      padding: 5px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      line-height: 1.3;
+      color: #0f172a;
+    }
+    .subtitle {
+      margin: 0 0 20px;
+      font-size: 14px;
+      color: #475569;
+      line-height: 1.5;
+    }
+    .notice {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      color: #92400e;
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      margin-bottom: 18px;
+      display: none;
+    }
+    .step {
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 12px;
+      background: #f8fafc;
+    }
+    .step-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .step-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #1d4ed8;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .step-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .step-desc {
+      margin: 0 0 12px;
+      font-size: 13px;
+      color: #475569;
+      line-height: 1.45;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 13px 16px;
+      border-radius: 12px;
+      transition: transform 0.1s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: #1d4ed8;
+      color: #ffffff;
+    }
+    .btn-install {
+      background: #059669;
+      color: #ffffff;
+    }
+    .tip {
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 12px;
+      background: #f1f5f9;
+      font-size: 12.5px;
+      color: #334155;
+      line-height: 1.55;
+    }
+    .footer {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+  </style>
 </head>
-<body style="font-family:sans-serif;text-align:center;padding:40px 20px;">
-  <h3>알람유(Alarm-U) 테스터 그룹으로 이동 중...</h3>
-  <p>자동으로 열리지 않으면 아래 버튼을 눌러주세요.</p>
-  <a href="https://groups.google.com/g/alarmu-tester"
-     style="display:inline-block;padding:12px 24px;background:#1a73e8;color:#fff;border-radius:8px;text-decoration:none;">
-    테스터 그룹 열기
-  </a>
+<body>
+  <main class="card">
+    <span class="badge">비공개 테스트 참여 안내</span>
+    <h1>알람유(Alarm-U)</h1>
+    <p class="subtitle">매일 같은 시간, 유튜브로 완성하는 나만의 루틴<br />아래 <strong>1번 → 2번 순서</strong>대로 눌러주세요.</p>
+
+    <div id="kakaoNotice" class="notice">
+      <strong>카카오톡 안에서 열렸습니다.</strong><br />
+      Google 로그인이 유지되지 않을 수 있으니, 오른쪽 아래 <strong>[⋯] → [다른 브라우저로 열기(Chrome)]</strong>로 열어주세요.
+    </div>
+
+    <section class="step">
+      <div class="step-header">
+        <span class="step-num">1</span>
+        <span class="step-title">테스터 권한 받기 (그룹 참여)</span>
+      </div>
+      <p class="step-desc">
+        버튼을 누른 뒤 열린 화면 위쪽의 <strong>[그룹 참여]</strong> 버튼을 눌러주세요.<br />
+        (가입 후 뒤로 돌아와 2번을 눌러주세요.)
+      </p>
+      <!-- Google 그룹 URL -->
+      <a class="btn btn-primary" href="https://groups.google.com/g/alarmu-tester" target="_blank" rel="noopener">
+        1. 테스터 그룹 참여하기
+      </a>
+    </section>
+
+    <section class="step">
+      <div class="step-header">
+        <span class="step-num">2</span>
+        <span class="step-title">알람유(Alarm-U) 설치하기</span>
+      </div>
+      <p class="step-desc">
+        <strong>[테스터 되기]</strong>를 누른 뒤 Google Play 스토어에서 앱을 설치해 주세요.<br />
+        (1번을 먼저 완료해야 정상적으로 보입니다.)
+      </p>
+      <!-- Play Console 비공개 테스트 참여 링크와 동일한지 확인하세요 -->
+      <a class="btn btn-install" href="https://play.google.com/apps/testing/alarmu.thegpa.kr" target="_blank" rel="noopener">
+        2. 비공개 테스트 참여 및 설치
+      </a>
+    </section>
+
+    <div class="tip">
+      <strong>안내 및 부탁 말씀</strong><br />
+      • Android 휴대폰에서 Google 계정으로 로그인된 상태로 진행해 주세요.<br />
+      • 정식 출시 심사를 위해 <strong>14일 동안 앱을 삭제하지 말고 유지</strong>해 주시면 큰 도움이 됩니다!
+    </div>
+
+    <p class="footer">알람유(Alarm-U) · Google Play 비공개 테스트</p>
+  </main>
+
+  <script>
+    (function () {
+      var ua = navigator.userAgent || "";
+      if (/KAKAOTALK/i.test(ua)) {
+        document.getElementById("kakaoNotice").style.display = "block";
+      }
+    })();
+  </script>
 </body>
 </html>
